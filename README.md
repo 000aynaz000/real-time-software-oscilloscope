@@ -87,6 +87,6 @@ Both scripts use the default audio input. You can test them with the built-in mi
 
 The original archive contains the report and code screenshots, rather than standalone Python source files. Both scripts were manually transcribed from those screenshots; the original acquisition, plotting, FFT and GUI logic is retained. The [source screenshots](source-screenshots/) are included for comparison. Both transcriptions were syntax-checked, and the GUI FFT function was checked with synthetic tones. The live audio/GUI and original hardware experiments have not been rerun for this repository packaging.
 
-## Author
+## Authors
 
-Aynaz Rezaeizadeh — Electrical Engineering, Sharif University of Technology
+Aynaz Rezaeizadeh and Parnia Parhizi — Electrical Engineering, Sharif University of Technology
